@@ -1,0 +1,441 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Maison Kashyan | מייסון כשיאן — Explore & Heritage</title>
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Editorial Typography: Cormorant Garamond, Frank Ruhl Libre, Assistant -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Assistant:wght@300;400;500&family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=Frank+Ruhl+Libre:wght@300;400;500&display=swap" rel="stylesheet">
+
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        alabaster: '#FAF8F4',
+                        ivoryMat: '#F4F0E8',
+                        navy: '#132033',
+                        navySoft: '#1B2B44',
+                        walnut: '#5C4030',
+                        brass: '#9C8256',
+                        inkMuted: '#4A5568'
+                    },
+                    fontFamily: {
+                        serif: ['"Cormorant Garamond"', 'serif'],
+                        hebrewSerif: ['"Frank Ruhl Libre"', '"Cormorant Garamond"', 'serif'],
+                        sans: ['"Assistant"', 'sans-serif']
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        html, body {
+            background-color: #FAF8F4;
+            color: #132033;
+            font-family: 'Assistant', sans-serif;
+            overflow-x: hidden;
+        }
+        .font-editorial {
+            font-family: 'Cormorant Garamond', serif;
+        }
+        .font-hebrew-editorial {
+            font-family: 'Frank Ruhl Libre', 'Cormorant Garamond', serif;
+        }
+        /* Subtle custom scrollbar */
+        ::-webkit-scrollbar {
+            width: 6px;
+        }
+        ::-webkit-scrollbar-track {
+            background: #FAF8F4;
+        }
+        ::-webkit-scrollbar-thumb {
+            background: #9C8256;
+        }
+    </style>
+</head>
+<body class="antialiased selection:bg-navy/10 selection:text-navy">
+
+    <!-- ==================== REFINED MINIMALIST HEADER ==================== -->
+    <header class="sticky top-0 z-40 bg-alabaster/90 backdrop-blur-sm border-b border-brass/30">
+        <div class="max-w-6xl mx-auto px-5 sm:px-8 h-20 flex items-center justify-between gap-4">
+            <!-- Minimalist Ship's Wheel Emblem & Wordmark -->
+            <a href="#top" class="flex items-center gap-3.5 group">
+                <svg class="w-8 h-8 text-brass shrink-0" viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <!-- Outer and inner wheel rings -->
+                    <circle cx="32" cy="32" r="18"/>
+                    <circle cx="32" cy="32" r="5"/>
+                    <!-- 8 Spokes extending to subtle handles -->
+                    <line x1="32" y1="7" x2="32" y2="27"/>
+                    <line x1="32" y1="37" x2="32" y2="57"/>
+                    <line x1="7" y1="32" x2="27" y2="32"/>
+                    <line x1="37" y1="32" x2="57" y2="32"/>
+                    <line x1="14.3" y1="14.3" x2="28.5" y2="28.5"/>
+                    <line x1="35.5" y1="35.5" x2="49.7" y2="49.7"/>
+                    <line x1="49.7" y1="14.3" x2="35.5" y2="28.5"/>
+                    <line x1="28.5" y1="35.5" x2="14.3" y2="49.7"/>
+                    <!-- Fine finial dots -->
+                    <circle cx="32" cy="7" r="1.2" fill="currentColor" stroke="none"/>
+                    <circle cx="32" cy="57" r="1.2" fill="currentColor" stroke="none"/>
+                    <circle cx="7" cy="32" r="1.2" fill="currentColor" stroke="none"/>
+                    <circle cx="57" cy="32" r="1.2" fill="currentColor" stroke="none"/>
+                </svg>
+                <div class="leading-none">
+                    <span class="font-editorial text-lg sm:text-xl tracking-[0.22em] text-navy block">Maison Kashyan</span>
+                    <span class="text-[11px] text-walnut tracking-[0.14em] mt-1 block">מייסון כשיאן</span>
+                </div>
+            </a>
+
+            <!-- Minimal Navigation -->
+            <nav aria-label="ניווט ראשי" class="flex items-center gap-5 sm:gap-8 text-xs sm:text-sm text-navy/80">
+                <a href="#about" class="hover:text-walnut transition-colors whitespace-nowrap hidden sm:inline">אודות הבית</a>
+                <a href="#philosophy" class="hover:text-walnut transition-colors whitespace-nowrap hidden sm:inline">התפיסה</a>
+                <a href="#inquiry" class="px-4 py-2 border border-navy/35 text-navy hover:border-navy hover:bg-navy hover:text-alabaster transition-colors whitespace-nowrap rounded-sm">
+                    תיאום פרטי
+                </a>
+            </nav>
+        </div>
+    </header>
+
+    <!-- ==================== EDITORIAL HERO SECTION (SPLIT ASYMMETRIC) ==================== -->
+    <section id="top" class="py-16 sm:py-24 lg:py-28 px-5 sm:px-8">
+        <div id="about" class="max-w-6xl mx-auto grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-16 items-center">
+
+            <!-- Text Column (Right in RTL) -->
+            <div class="lg:col-span-5 space-y-7">
+                <div class="flex items-center gap-3">
+                    <span class="w-8 h-px bg-brass/70"></span>
+                    <span class="font-editorial italic text-base text-walnut tracking-wider">Explore &amp; Heritage</span>
+                </div>
+
+                <h1 class="font-hebrew-editorial text-4xl sm:text-5xl lg:text-[3.5rem] font-normal text-navy leading-[1.18]">
+                    שקט, חומר ומורשת.
+                </h1>
+
+                <p class="text-base sm:text-lg text-navy/80 font-light leading-relaxed max-w-md">
+                    בית יצירה ואביזרי זמן מבית מייסון כשיאן. אנו מציעים שעוני עץ מכאניים בעבודת יד בגילוף טבעי מעץ אלון אירופאי משובח, לצד עניבות גיאומטריות בסגנון וינטאג׳ עשויות 100% משי טבעי איכותי — בגישה פריזאית מאופקת ומקורית, ללא קטלוג פומבי ובתיאום אישי בלבד.
+                </p>
+
+                <div class="pt-2 flex flex-wrap items-center gap-4">
+                    <a href="#inquiry" class="inline-block px-7 py-3 border border-navy text-navy hover:bg-navy hover:text-alabaster transition-colors text-sm tracking-wide rounded-sm">
+                        לפנייה ותיאום פגישה
+                    </a>
+                </div>
+            </div>
+
+            <!-- Editorial Image Frame (Left in RTL) -->
+            <figure class="lg:col-span-7">
+                <div class="p-3 sm:p-5 bg-ivoryMat border border-brass/35 rounded-sm">
+                    <div class="overflow-hidden border border-brass/20 bg-alabaster">
+                        <img
+                            src="image_287c0d.png"
+                            alt="Maison Kashyan Heritage Wooden Watch"
+                            class="w-full h-auto block object-cover"
+                            onerror="this.onerror=null;this.src='https://placehold.co/900x900/F4F0E8/132033?text=Maison+Kashyan+Heritage+Timepiece';"
+                        >
+                    </div>
+                </div>
+                <figcaption class="mt-4 flex flex-col sm:flex-row sm:items-center sm:justify-between gap-1 text-xs text-walnut/90">
+                    <span class="font-editorial text-sm tracking-wide text-navy">Maison Kashyan — Explore &amp; Heritage</span>
+                    <span class="font-light">עץ אלון אירופאי, לוח כחול עמוק ומנגנון מכאני פתוח</span>
+                </figcaption>
+            </figure>
+
+        </div>
+    </section>
+
+    <!-- ==================== PHILOSOPHY / CRAFTSMANSHIP ==================== -->
+    <section id="philosophy" class="py-20 sm:py-28 px-5 sm:px-8 border-t border-brass/30">
+        <div class="max-w-6xl mx-auto">
+            <div class="mb-14 flex flex-col sm:flex-row sm:items-end justify-between gap-4">
+                <div class="space-y-2">
+                    <span class="font-editorial text-xs uppercase tracking-[0.28em] text-brass">Savoir-Faire</span>
+                    <h2 class="font-hebrew-editorial text-3xl sm:text-4xl font-normal text-navy">התפיסה של הבית</h2>
+                </div>
+                <p class="text-sm text-walnut font-light max-w-sm">
+                    דיוק אירופי שקט, בחירת חומרים קפדנית ויחס אישי ללא רעש מיותר.
+                </p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-10 lg:gap-12">
+                <!-- 01 -->
+                <article class="pt-6 border-t border-brass/40 space-y-3">
+                    <div class="font-editorial text-sm tracking-[0.2em] text-brass">01</div>
+                    <h3 class="font-hebrew-editorial text-2xl font-normal text-navy">שעוני עץ מכאניים</h3>
+                    <p class="text-sm sm:text-base text-navy/75 font-light leading-relaxed">
+                        עבודת יד בגילוף טבעי מעץ אלון אירופאי משובח, עם מנגנון מכאני חשוף ותחושה חמה, מדויקת ועל-זמנית על פרק היד.
+                    </p>
+                </article>
+
+                <!-- 02 -->
+                <article class="pt-6 border-t border-brass/40 space-y-3">
+                    <div class="font-editorial text-sm tracking-[0.2em] text-brass">02</div>
+                    <h3 class="font-hebrew-editorial text-2xl font-normal text-navy">עניבות וינטאג׳ מ-100% משי</h3>
+                    <p class="text-sm sm:text-base text-navy/75 font-light leading-relaxed">
+                        עניבות גיאומטריות בסגנון וינטאג׳ קלאסי, ארוגות מ-100% משי טבעי איכותי (משי תולעי משי) בתפירה ידנית וקו פריזאי מאופק.
+                    </p>
+                </article>
+
+                <!-- 03 -->
+                <article class="pt-6 border-t border-brass/40 space-y-3">
+                    <div class="font-editorial text-sm tracking-[0.2em] text-brass">03</div>
+                    <h3 class="font-hebrew-editorial text-2xl font-normal text-navy">סטייל מקורי ויחס אישי</h3>
+                    <p class="text-sm sm:text-base text-navy/75 font-light leading-relaxed">
+                        ללא קטלוג פומבי, ללא מחירים גלויים וללא מכירה המונית. התאמה אישית, פרופורציות נקיות ושיחה ישירה ודיסקרטית.
+                    </p>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== PRIVATE INQUIRY / CONTACT ==================== -->
+    <section id="inquiry" class="py-20 sm:py-28 px-5 sm:px-8 bg-navy text-alabaster">
+        <div class="max-w-3xl mx-auto space-y-12">
+            <div class="text-center space-y-3">
+                <span class="font-editorial italic text-lg text-brass tracking-wide">Rendez-Vous Privé</span>
+                <h2 class="font-hebrew-editorial text-3xl sm:text-4xl font-normal text-alabaster">תיאום שיחה פרטית</h2>
+                <p class="text-sm sm:text-base text-alabaster/75 font-light max-w-xl mx-auto leading-relaxed">
+                    להתעניינות בפריטי הבית או לתיאום פגישה אישית, השאירו פרטים ונשוב אליכם באופן דיסקרטי.
+                </p>
+            </div>
+
+            <form id="inquiry-form" class="border border-brass/35 p-6 sm:p-10 space-y-6 rounded-sm">
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-6">
+                    <div>
+                        <label for="full-name" class="block text-xs tracking-wider text-alabaster/80 mb-2">שם מלא</label>
+                        <input
+                            id="full-name"
+                            name="fullName"
+                            type="text"
+                            required
+                            placeholder="שם פרטי ומשפחה"
+                            class="w-full px-3 py-2.5 bg-transparent border-b border-alabaster/30 focus:border-brass focus:outline-none text-alabaster placeholder:text-alabaster/35 text-sm transition-colors"
+                        >
+                    </div>
+                    <div>
+                        <label for="contact-info" class="block text-xs tracking-wider text-alabaster/80 mb-2">אימייל או העדפת יצירת קשר</label>
+                        <input
+                            id="contact-info"
+                            name="contactInfo"
+                            type="text"
+                            required
+                            placeholder="כתובת אימייל או שעת שיחה נוחה"
+                            class="w-full px-3 py-2.5 bg-transparent border-b border-alabaster/30 focus:border-brass focus:outline-none text-alabaster placeholder:text-alabaster/35 text-sm transition-colors"
+                        >
+                    </div>
+                </div>
+
+                <div>
+                    <label for="interest-topic" class="block text-xs tracking-wider text-alabaster/80 mb-2">תחום עניין</label>
+                    <select
+                        id="interest-topic"
+                        name="interest"
+                        class="w-full px-3 py-2.5 bg-navy border-b border-alabaster/30 focus:border-brass focus:outline-none text-alabaster text-sm transition-colors"
+                    >
+                        <option value="שעון עץ מכאני">שעון עץ מכאני</option>
+                        <option value="עניבות משי וינטאג׳">עניבות משי וינטאג׳</option>
+                        <option value="ייעוץ וסטיילינג אישי">ייעוץ וסטיילינג אישי</option>
+                    </select>
+                </div>
+
+                <div>
+                    <label for="short-message" class="block text-xs tracking-wider text-alabaster/80 mb-2">הודעה</label>
+                    <textarea
+                        id="short-message"
+                        name="message"
+                        rows="3"
+                        required
+                        placeholder="כמה מילים על הפנייה או העדפה למועד שיחה..."
+                        class="w-full px-3 py-2.5 bg-transparent border-b border-alabaster/30 focus:border-brass focus:outline-none text-alabaster placeholder:text-alabaster/35 text-sm resize-none transition-colors"
+                    ></textarea>
+                </div>
+
+                <div class="pt-3 flex flex-col sm:flex-row sm:items-center sm:justify-between gap-4">
+                    <div class="flex flex-wrap items-center gap-3">
+                        <button
+                            type="submit"
+                            class="px-8 py-3 border border-brass bg-brass/10 text-alabaster hover:bg-brass hover:text-navy transition-colors text-sm tracking-wide cursor-pointer rounded-sm"
+                        >
+                            שליחת פנייה
+                        </button>
+                        <button
+                            type="button"
+                            id="direct-whatsapp-btn"
+                            class="px-6 py-3 border border-alabaster/35 text-alabaster/90 hover:border-brass hover:text-alabaster transition-colors text-sm cursor-pointer rounded-sm"
+                        >
+                            פנייה בוואטסאפ
+                        </button>
+                    </div>
+                    <a
+                        href="mailto:1234serino@gmail.com"
+                        class="text-xs text-alabaster/70 hover:text-brass transition-colors font-light"
+                    >
+                        1234serino@gmail.com
+                    </a>
+                </div>
+
+                <!-- Polite client-side confirmation & discreet backup channels -->
+                <div
+                    id="inquiry-confirmation"
+                    class="hidden p-5 border-t border-brass/40 text-alabaster/90 space-y-3"
+                    role="status"
+                    aria-live="polite"
+                >
+                    <div class="font-hebrew-editorial text-lg text-alabaster">תודה על פנייתך ל־Maison Kashyan.</div>
+                    <p id="inquiry-confirmation-text" class="text-sm text-alabaster/75 font-light leading-relaxed"></p>
+                    <div class="flex flex-wrap items-center gap-4 pt-1 text-xs">
+                        <button
+                            type="button"
+                            id="backup-whatsapp-btn"
+                            class="px-4 py-2 border border-brass/60 text-brass hover:bg-brass hover:text-navy transition-colors cursor-pointer rounded-sm"
+                        >
+                            פנייה בוואטסאפ
+                        </button>
+                        <a
+                            id="backup-email-link"
+                            href="mailto:1234serino@gmail.com"
+                            class="px-4 py-2 border border-alabaster/30 text-alabaster/85 hover:border-brass hover:text-alabaster transition-colors rounded-sm"
+                        >
+                            1234serino@gmail.com
+                        </a>
+                    </div>
+                </div>
+            </form>
+        </div>
+    </section>
+
+    <!-- ==================== MINIMAL FOOTER ==================== -->
+    <footer class="bg-alabaster border-t border-brass/30 py-10 px-5 sm:px-8">
+        <div class="max-w-6xl mx-auto flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-walnut">
+            <div class="flex items-center gap-3">
+                <svg class="w-5 h-5 text-brass" viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" aria-hidden="true">
+                    <circle cx="32" cy="32" r="18"/>
+                    <circle cx="32" cy="32" r="5"/>
+                    <line x1="32" y1="7" x2="32" y2="27"/>
+                    <line x1="32" y1="37" x2="32" y2="57"/>
+                    <line x1="7" y1="32" x2="27" y2="32"/>
+                    <line x1="37" y1="32" x2="57" y2="32"/>
+                    <line x1="14.3" y1="14.3" x2="28.5" y2="28.5"/>
+                    <line x1="35.5" y1="35.5" x2="49.7" y2="49.7"/>
+                    <line x1="49.7" y1="14.3" x2="35.5" y2="28.5"/>
+                    <line x1="28.5" y1="35.5" x2="14.3" y2="49.7"/>
+                </svg>
+                <span class="font-editorial text-sm tracking-[0.2em] text-navy">Maison Kashyan</span>
+            </div>
+
+            <div class="flex items-center gap-5 text-navy/80">
+                <button
+                    type="button"
+                    id="footer-whatsapp-btn"
+                    class="hover:text-walnut transition-colors cursor-pointer"
+                >
+                    פנייה בוואטסאפ
+                </button>
+                <span class="text-brass/50">|</span>
+                <a
+                    href="mailto:1234serino@gmail.com"
+                    class="hover:text-walnut transition-colors"
+                >
+                    1234serino@gmail.com
+                </a>
+            </div>
+
+            <div class="text-navy/70">© 2026 Maison Kashyan — Explore &amp; Heritage</div>
+        </div>
+    </footer>
+
+    <script>
+        (function () {
+            // Dynamically construct the WhatsApp endpoint so no raw number appears in visible HTML
+            const WA_BASE = ['https://', 'wa.me/', '972556679373'].join('');
+            const EMAIL_ADDR = ['1234serino', '@', 'gmail.com'].join('');
+
+            let lastSummaryText =
+                'שלום Maison Kashyan, אשמח לתאם שיחה פרטית לגבי שעוני עץ מכאניים או עניבות משי וינטאג׳.';
+
+            /**
+             * Opens WhatsApp in a new tab with the provided pre-filled Hebrew message.
+             */
+            function openWhatsApp(messageText) {
+                const url = WA_BASE + '?text=' + encodeURIComponent(messageText);
+                window.open(url, '_blank', 'noopener,noreferrer');
+            }
+
+            /**
+             * Builds a formatted Hebrew summary of the inquiry form submission.
+             */
+            function buildSummary(name, contact, topic, message) {
+                return [
+                    'פנייה חדשה — Maison Kashyan',
+                    'שם מלא: ' + name,
+                    'אימייל / העדפת קשר: ' + contact,
+                    'תחום עניין: ' + topic,
+                    'הודעה: ' + message
+                ].join('\n');
+            }
+
+            // Direct discreet WhatsApp triggers (form area & footer)
+            const directWaBtn = document.getElementById('direct-whatsapp-btn');
+            const footerWaBtn = document.getElementById('footer-whatsapp-btn');
+            const backupWaBtn = document.getElementById('backup-whatsapp-btn');
+
+            if (directWaBtn) {
+                directWaBtn.addEventListener('click', function () {
+                    openWhatsApp(lastSummaryText);
+                });
+            }
+            if (footerWaBtn) {
+                footerWaBtn.addEventListener('click', function () {
+                    openWhatsApp('שלום Maison Kashyan, אשמח לפרטים נוספים ותיאום שיחה אישית.');
+                });
+            }
+            if (backupWaBtn) {
+                backupWaBtn.addEventListener('click', function () {
+                    openWhatsApp(lastSummaryText);
+                });
+            }
+
+            // Private inquiry form submission handler
+            const form = document.getElementById('inquiry-form');
+            const confirmation = document.getElementById('inquiry-confirmation');
+            const confirmationText = document.getElementById('inquiry-confirmation-text');
+            const backupEmailLink = document.getElementById('backup-email-link');
+
+            if (form) {
+                form.addEventListener('submit', function (event) {
+                    event.preventDefault();
+                    try {
+                        const name = document.getElementById('full-name').value.trim();
+                        const contact = document.getElementById('contact-info').value.trim();
+                        const topic = document.getElementById('interest-topic').value;
+                        const message = document.getElementById('short-message').value.trim();
+
+                        lastSummaryText = buildSummary(name, contact, topic, message);
+
+                        if (backupEmailLink) {
+                            const subject = encodeURIComponent('פנייה פרטית — Maison Kashyan | ' + topic);
+                            const body = encodeURIComponent(lastSummaryText);
+                            backupEmailLink.href = 'mailto:' + EMAIL_ADDR + '?subject=' + subject + '&body=' + body;
+                        }
+
+                        confirmationText.textContent =
+                            'פרטי הפנייה של ' + name + ' הוכנו לשליחה. פתחנו עבורך חלון וואטסאפ עם נוסח ההודעה; אם לא נפתח אוטומטית, ניתן להשתמש בכפתורי הגיבוי שלמטה.';
+                        confirmation.classList.remove('hidden');
+
+                        openWhatsApp(lastSummaryText);
+                        form.reset();
+                    } catch (err) {
+                        confirmationText.textContent =
+                            'אירעה תקלה זמנית בהכנת הפנייה. ניתן לפנות ישירות דרך הכפתורים שלמטה.';
+                        confirmation.classList.remove('hidden');
+                    }
+                });
+            }
+        })();
+    </script>
+</body>
+</html>
